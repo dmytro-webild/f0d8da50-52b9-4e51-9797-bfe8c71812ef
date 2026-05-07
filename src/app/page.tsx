@@ -45,8 +45,8 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroSplit
       background={{ variant: "gradient-bars" }}
-      title="We Turn Moments Into Timeless Stories"
-      description="Crafting premium cinematic visuals and photography for luxury brands and modern couples."
+      title="We Craft Visual Experiences For Dental Clinics. Solar Energy Brands. Weddings. Interviews. Films."
+      description="We implement cinematic animated text rotation with premium motion to elevate your brand presence."
       buttons={[
         { text: "View Portfolio", href: "#portfolio" },
         { text: "Book Your Session", href: "#contact" },
