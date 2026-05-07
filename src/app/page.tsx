@@ -51,7 +51,7 @@ export default function LandingPage() {
         { text: "View Portfolio", href: "#portfolio" },
         { text: "Book Your Session", href: "#contact" },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/top-view-wedding-planning-resources-arrangement_23-2150279496.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778162158189-b9vmn4pc.jpg"
       imageAlt="Cinematic production montage"
       mediaAnimation="opacity"
       avatarText="Trusted by 300+ creative partners"
