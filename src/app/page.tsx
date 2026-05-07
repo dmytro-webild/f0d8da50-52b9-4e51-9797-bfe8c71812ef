@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
-import HeroBillboard from '@/components/sections/hero/HeroBillboard';
+import HeroSplit from '@/components/sections/hero/HeroSplit';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
@@ -45,44 +45,24 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroBillboard
-      background={{
-        variant: "gradient-bars"}}
+      <HeroSplit
+      background={{ variant: "gradient-bars" }}
       title="We Turn Moments Into Timeless Stories"
       description="Crafting premium cinematic visuals and photography for luxury brands and modern couples."
       buttons={[
-        {
-          text: "View Portfolio",          href: "#portfolio"},
-        {
-          text: "Book Your Session",          href: "#contact"},
+        { text: "View Portfolio", href: "#portfolio" },
+        { text: "Book Your Session", href: "#contact" },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/top-view-wedding-planning-resources-arrangement_23-2150279496.jpg"
       imageAlt="Cinematic production montage"
       mediaAnimation="opacity"
-      avatars={[
-        {
-          src: "http://img.b2bpic.net/free-photo/businesswoman-s-hand-working-laptop-with-glass-chocolate-milkshake-water-wooden-desk_23-2147970879.jpg",          alt: "Businesswoman working on laptop"},
-        {
-          src: "http://img.b2bpic.net/free-photo/medium-shot-woman-working-late-night_23-2150170690.jpg",          alt: "Woman working late at night"},
-        {
-          src: "http://img.b2bpic.net/free-photo/still-life-device-table_23-2150994346.jpg",          alt: "Device on table"},
-        {
-          src: "http://img.b2bpic.net/free-photo/closeup-portrait-dreamy-gorgeous-young-woman-student-studying-campus-hall-leaning-wall-sit-floor-with-homework-reading-exercise-book-studying-new-languages-courses_197531-30582.jpg",          alt: "Student studying"},
-        {
-          src: "http://img.b2bpic.net/free-photo/front-view-unknown-young-man-posing_23-2149417572.jpg",          alt: "Young man posing"},
-      ]}
       avatarText="Trusted by 300+ creative partners"
       marqueeItems={[
-        {
-          type: "text",          text: "Cinematic Production"},
-        {
-          type: "text",          text: "Luxury Branding"},
-        {
-          type: "text",          text: "Wedding Storytelling"},
-        {
-          type: "text",          text: "Aerial Cinematography"},
-        {
-          type: "text",          text: "Commercial Strategy"},
+        { type: "text", text: "Cinematic Production" },
+        { type: "text", text: "Luxury Branding" },
+        { type: "text", text: "Wedding Storytelling" },
+        { type: "text", text: "Aerial Cinematography" },
+        { type: "text", text: "Commercial Strategy" },
       ]}
     />
   </div>
