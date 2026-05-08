@@ -12,8 +12,8 @@ import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
-import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
-import { Award, Camera, Film, Star } from "lucide-react";
+import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
+import { Award, Camera, Film, Star, Zap } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -24,9 +24,9 @@ export default function LandingPage() {
         contentWidth="compact"
         sizing="largeSmallSizeMediumTitles"
         background="fluid"
-        cardStyle="layered-gradient"
+        cardStyle="glass-elevated"
         primaryButtonStyle="primary-glow"
-        secondaryButtonStyle="layered"
+        secondaryButtonStyle="glass"
         headingFontWeight="semibold"
     >
       <ReactLenis root>
@@ -78,23 +78,24 @@ export default function LandingPage() {
   </div>
 
   <div id="pricing" data-section="pricing">
-      <PricingCardNine
+      <PricingCardFive
         animationType="blur-reveal"
         textboxLayout="split"
-        useInvertedBackground={false}
-        title="Premium Packages"
-        description="Select the perfect creative package for your vision."
+        useInvertedBackground={true}
+        title="Premium Cinematic Packages"
+        description="Tailored solutions for high-end production."
         plans={[
           {
-            id: "basic",            title: "Basic",            price: "$1,500",            period: "/session",            features: ["2 Hours Coverage", "50 Edited Photos", "Online Gallery", "Standard Delivery"],
-            button: { text: "Get Started" }
+            id: "basic",            tag: "Essential",            price: "€1,500",            period: "/session",            description: "Core coverage for intimate moments.",            featuresTitle: "Included",            features: ["2 Hours Coverage", "50 Edited Photos", "Online Gallery", "Standard Delivery"],
+            button: { text: "Select Basic" }
           },
           {
-            id: "premium",            title: "Premium",            price: "$3,500",            period: "/session",            features: ["6 Hours Coverage", "Cinematic Highlights Film", "200+ Edited Photos", "Priority Delivery"],
-            button: { text: "Most Popular" }
+            id: "premium",            tag: "Most Popular",            tagIcon: Zap,
+            price: "€3,500",            period: "/session",            description: "Elevated cinematic storytelling experience.",            featuresTitle: "Everything in Basic, plus:",            features: ["6 Hours Coverage", "Cinematic Highlights Film", "200+ Edited Photos", "Priority Delivery"],
+            button: { text: "Choose Premium" }
           },
           {
-            id: "luxury",            title: "Luxury",            price: "$6,000",            period: "/session",            features: ["Full Day Coverage", "Full Cinematic Film", "All Rights Included", "Aerial Shots", "Exclusive Print Box"],
+            id: "luxury",            tag: "Exclusive",            price: "€6,000",            period: "/session",            description: "Total creative immersion and legacy creation.",            featuresTitle: "Everything in Premium, plus:",            features: ["Full Day Coverage", "Full Cinematic Film", "All Rights Included", "Aerial Shots", "Exclusive Print Box"],
             button: { text: "Inquire Now" }
           }
         ]}
@@ -114,7 +115,6 @@ export default function LandingPage() {
         { title: "Brand Shoots", description: "Elevating your identity through luxury photography.", imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-posing-outdoors_23-2150204407.jpg" },
         { title: "Event Coverage", description: "Professional coverage of exclusive corporate and social events.", imageSrc: "http://img.b2bpic.net/free-photo/portrait-drag-man-putting-makeup_23-2149218631.jpg" },
         { title: "Drone Filming", description: "Stunning aerial perspectives for dynamic storytelling.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778162498894-gntztsrg.webp" },
-        { title: "Social Media Content", description: "Short-form promotional content optimized for engagement.", imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-posing-outdoors_23-2150204408.jpg" },
       ]}
       title="Our Expertise"
       description="Comprehensive creative media solutions tailored for the sophisticated client."
