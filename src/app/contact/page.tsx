@@ -29,7 +29,7 @@ export default function ContactPage() {
               { name: "Pricing", id: "pricing" },
               { name: "Services", id: "services" },
               { name: "FAQ", id: "faq" },
-              { name: "Contact", href: "/contact" },
+              { name: "Contact", id: "contact" },
             ]}
             brandName="LARISSA PRO"
           />

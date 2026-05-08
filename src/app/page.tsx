@@ -39,7 +39,7 @@ export default function LandingPage() {
         { name: "Pricing", id: "pricing" },
         { name: "Services", id: "services" },
         { name: "FAQ", id: "faq" },
-        { name: "Contact", href: "/contact" },
+        { name: "Contact", id: "contact" },
       ]}
       brandName="LARISSA PRO"
     />
@@ -179,10 +179,10 @@ export default function LandingPage() {
         title="Frequently Asked Questions"
         description="Common inquiries about our production process and services."
         faqs={[
-          { id: "q1", title: "How do I book a session?", content: "Simply fill out the inquiry form at our contact page with your project details and preferred dates. Alternatively, you can <a href='/contact' style='text-decoration:underline;'>book your session here</a>." },
-          { id: "q2", title: "What is the turnaround time?", content: "Typically, photography edits are ready within 14 days, and cinematic films within 30 days after the event." },
-          { id: "q3", title: "Do you travel for shoots?", content: "Absolutely. We specialize in destination weddings and international commercial campaigns." },
-          { id: "q4", title: "What is included in the package?", content: "Every package includes high-resolution digital files, an online gallery, and professional editing." }
+          { id: "q1", title: "How do I book a session?", content: "Simply fill out the inquiry form at our contact page with your project details and preferred dates. Alternatively, you can book your session here." },
+          { id: "q2", title: "What is the turnaround time?", content: "Typically, photography edits are ready within 14 days, and films within 30 days." },
+          { id: "q3", title: "Do you travel for shoots?", content: "Absolutely. We specialize in destination weddings." },
+          { id: "q4", title: "What is included in the package?", content: "Every package includes files, an online gallery, and editing." }
         ]}
       />
   </div>
