@@ -39,7 +39,7 @@ export default function LandingPage() {
         { name: "Pricing", id: "pricing" },
         { name: "Services", id: "services" },
         { name: "FAQ", id: "faq" },
-        { name: "Contact", id: "contact" },
+        { name: "Contact", href: "/contact" },
       ]}
       brandName="LARISSA PRO"
     />
@@ -51,7 +51,7 @@ export default function LandingPage() {
       description="Crafting premium cinematic visuals and photography for luxury brands and modern couples."
       buttons={[
         { text: "Explore Our Cinematic Work", href: "#portfolio" },
-        { text: "Book Your Session", href: "#contact" },
+        { text: "Book Your Session", href: "/contact" },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778160081384-88zfh2iq.jpg"
       imageAlt="Cinematic production montage"
@@ -90,11 +90,11 @@ export default function LandingPage() {
         plans={[
           {
             id: "classic",            badge: "Classic",            price: "€2,900",            name: "Classic Wedding Coverage",            features: ["6 Hours Cinematic Videography", "Full Ceremony Edit", "Professional Audio Mastering", "Digital Gallery Delivery", "Soft Gold Accent Edit"],
-            buttons: [{ text: "Inquire Now" }]
+            buttons: [{ text: "Inquire Now", href: "/contact" }]
           },
           {
             id: "luxury",            badge: "Luxury",            price: "€4,900",            name: "Luxury Cinematic Wedding",            features: ["Full Day Coverage", "Cinematic Feature Film", "Drone Aerial Shots", "Gold-Tier Cinematic Color Grade", "Personalized Luxury Print Album"],
-            buttons: [{ text: "Check Availability" }]
+            buttons: [{ text: "Check Availability", href: "/contact" }]
           }
         ]}
       />
@@ -179,24 +179,12 @@ export default function LandingPage() {
         title="Frequently Asked Questions"
         description="Common inquiries about our production process and services."
         faqs={[
-          { id: "q1", title: "How do I book a session?", content: "Simply fill out the inquiry form at the bottom of the page with your project details and preferred dates. Alternatively, you can <a href='#contact' style='text-decoration:underline;'>book your session here</a>." },
+          { id: "q1", title: "How do I book a session?", content: "Simply fill out the inquiry form at our contact page with your project details and preferred dates. Alternatively, you can <a href='/contact' style='text-decoration:underline;'>book your session here</a>." },
           { id: "q2", title: "What is the turnaround time?", content: "Typically, photography edits are ready within 14 days, and cinematic films within 30 days after the event." },
           { id: "q3", title: "Do you travel for shoots?", content: "Absolutely. We specialize in destination weddings and international commercial campaigns." },
           { id: "q4", title: "What is included in the package?", content: "Every package includes high-resolution digital files, an online gallery, and professional editing." }
         ]}
       />
-  </div>
-
-  <div id="contact" data-section="contact">
-      <ContactCenter
-      tag="Contact"
-      title="Get in Touch"
-      description="We're here to help with any inquiries about our services."
-      buttonText="Submit Inquiry"
-      onSubmit={(email) => console.log("Submitted", email)}
-      background={{ variant: "plain" }}
-      useInvertedBackground={false}
-    />
   </div>
 
   <div id="footer" data-section="footer">
