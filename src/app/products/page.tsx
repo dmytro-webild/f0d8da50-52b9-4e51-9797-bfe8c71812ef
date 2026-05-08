@@ -40,7 +40,7 @@ export default function ProductsPage() {
           <ProductCatalog 
             layout="page"
             products={[
-              { id: "1", name: "Cinematic Wedding Preset Pack", price: "€49", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778160081384-88zfh2iq.jpg", rating: 5 },
+              { id: "1", name: "Cinematic Wedding Preset Pack", price: "€49", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778160081384-88zfh2iq.jpg?_wi=1", rating: 5 },
               { id: "2", name: "Professional Color Grading LUTs", price: "€89", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778162498894-gntztsrg.webp", rating: 5 }
             ]}
           />
