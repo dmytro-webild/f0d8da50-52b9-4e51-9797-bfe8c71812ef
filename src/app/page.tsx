@@ -53,7 +53,7 @@ export default function LandingPage() {
         { text: "View Portfolio", href: "#portfolio" },
         { text: "Book Your Session", href: "#contact" },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778163269678-ac96hmbx.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778235320907-2izvyvs3.jpg"
       imageAlt="Cinematic production montage"
       mediaAnimation="opacity"
       avatarText="Trusted by 300+ creative partners"
