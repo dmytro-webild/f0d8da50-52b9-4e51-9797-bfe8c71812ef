@@ -89,9 +89,10 @@ export default function LandingPage() {
         title="Premium Cinematic Production"
         description="Exquisite storytelling crafted for your most significant moments and professional visions."
         plans={[
-          { id: "p1", title: "Wedding Packages", price: "From €2,900", period: "Event", features: ["Basic Coverage", "Premium Cinematic Edit", "Luxury Highlights Film"], button: { text: "Inquire Wedding" } },
-          { id: "p2", title: "Commercial Video", price: "Custom Quote", period: "Project", features: ["Single Commercial Spot", "Brand Strategy Sessions", "Professional Color Grading"], button: { text: "Request Quote" } },
-          { id: "p3", title: "Social Media Monthly", price: "€1,500", period: "Monthly", features: ["Monthly Content Curation", "Short-Form Reels", "Brand Strategy Support"], button: { text: "Subscribe" } }
+          { id: "p1", title: "Indoor Wedding Package", price: "€700", period: "Package", features: ["Cinematic Coverage", "Full Professional Edit", "Digital Gallery"], button: { text: "Book Now" } },
+          { id: "p2", title: "Full Cinematic Wedding Package", price: "€1,250", period: "Package", features: ["Cinematic Full Coverage", "Drone Footage", "Extended Highlights Reel"], button: { text: "Book Now" } },
+          { id: "p3", title: "Single Social Media Video", price: "€600", period: "Project", features: ["Short-Form Optimization", "Custom Color Grading", "Brand Integration"], button: { text: "Book Now" } },
+          { id: "p4", title: "Monthly Subscription Package", price: "€2,800", period: "Monthly", features: ["Consistent Content Creation", "Strategy Support", "Priority Scheduling"], button: { text: "Subscribe" } }
         ]}
       />
   </div>
