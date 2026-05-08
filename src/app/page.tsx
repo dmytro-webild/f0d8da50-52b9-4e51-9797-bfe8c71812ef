@@ -13,6 +13,7 @@ import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCar
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
 import PricingCardThree from '@/components/sections/pricing/PricingCardThree';
+import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import { Award, Camera, Film, Star, Zap } from "lucide-react";
 
 export default function LandingPage() {
@@ -56,6 +57,15 @@ export default function LandingPage() {
       imageAlt="Cinematic production montage"
       showBlur={true}
       textPosition="bottom"
+    />
+  </div>
+
+  <div id="social-proof" data-section="social-proof">
+    <SocialProofOne 
+      title="Trusted by Modern Brands & Couples"
+      names={["VOGUE", "HARPER'S BAZAAR", "NETFLIX", "ADOBE", "SONY"]
+      }
+      useInvertedBackground={false}
     />
   </div>
 
