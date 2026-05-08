@@ -46,7 +46,7 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroOverlay
-      title="We Turn Moments Into Timeless Stories"
+      title="Elevate Your Legacy with Cinematic Storytelling"
       description="Crafting premium cinematic visuals and photography for luxury brands and modern couples."
       buttons={[
         { text: "View Portfolio", href: "#portfolio" },
