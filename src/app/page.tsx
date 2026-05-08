@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
-import FooterBase from '@/components/sections/footer/FooterBase';
+import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 import HeroOverlay from '@/components/sections/hero/HeroOverlay';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
@@ -198,11 +198,11 @@ export default function LandingPage() {
   </div>
 
   <div id="footer" data-section="footer">
-      <FooterBase
+      <FooterLogoEmphasis
         logoText="LARISSA PRO"
         columns={[
-          { title: "Connect", items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }, { label: "YouTube", href: "#" }, { label: "Facebook", href: "#" }] },
-          { title: "Contact", items: [{ label: "hello@larissapro.com", href: "mailto:hello@larissapro.com" }, { label: "+1 (555) 012-3456", href: "tel:+15550123456" }] }
+          { items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }, { label: "YouTube", href: "#" }] },
+          { items: [{ label: "Contact", href: "mailto:hello@larissapro.com" }, { label: "Privacy", href: "#" }] }
         ]}
     />
   </div>
