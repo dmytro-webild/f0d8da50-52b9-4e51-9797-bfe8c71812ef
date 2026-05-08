@@ -1,0 +1,55 @@
+"use client";
+
+import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
+import ReactLenis from "lenis/react";
+import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
+import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
+
+export default function SocialMediaPage() {
+  return (
+    <ThemeProvider
+        defaultButtonVariant="text-shift"
+        defaultTextAnimation="background-highlight"
+        borderRadius="rounded"
+        contentWidth="compact"
+        sizing="largeSmallSizeMediumTitles"
+        background="fluid"
+        cardStyle="glass-elevated"
+        primaryButtonStyle="primary-glow"
+        secondaryButtonStyle="glass"
+        headingFontWeight="semibold"
+    >
+      <ReactLenis root>
+        <div id="nav" data-section="nav">
+          <NavbarStyleCentered
+            navItems={[
+              { name: "Home", id: "/" },
+              { name: "Portfolio", id: "portfolio" },
+              { name: "Pricing", id: "pricing" },
+              { name: "Services", id: "services" },
+              { name: "FAQ", id: "faq" },
+              { name: "Social Media", id: "/social-media" },
+              { name: "Contact", id: "contact" },
+            ]}
+            brandName="LARISSA PRO"
+          />
+        </div>
+
+        <div className="min-h-screen py-20 px-8 flex items-center justify-center">
+          <div className="max-w-2xl text-center">
+            <h1 className="text-4xl font-bold mb-6">Our Social Media Presence</h1>
+            <p className="text-lg opacity-80">Explore our latest updates, behind-the-scenes content, and client features across our platforms.</p>
+          </div>
+        </div>
+
+        <div id="footer" data-section="footer">
+          <FooterLogoReveal
+            logoText="LARISSA PRO"
+            leftLink={{ text: "Privacy Policy", href: "#" }}
+            rightLink={{ text: "Terms of Service", href: "#" }}
+          />
+        </div>
+      </ReactLenis>
+    </ThemeProvider>
+  );
+}
