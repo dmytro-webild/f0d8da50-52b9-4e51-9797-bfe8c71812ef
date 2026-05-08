@@ -188,6 +188,8 @@ export default function LandingPage() {
       description="We're here to help with any inquiries about our services."
       buttonText="Submit Inquiry"
       onSubmit={(email) => console.log("Submitted", email)}
+      background={{ variant: "plain" }}
+      useInvertedBackground={false}
     />
   </div>
 
