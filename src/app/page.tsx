@@ -12,6 +12,7 @@ import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
+import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
 import { Award, Camera, Film, Star } from "lucide-react";
 
 export default function LandingPage() {
@@ -34,6 +35,7 @@ export default function LandingPage() {
       navItems={[
         { name: "Home", id: "hero" },
         { name: "Portfolio", id: "portfolio" },
+        { name: "Pricing", id: "pricing" },
         { name: "Services", id: "services" },
         { name: "FAQ", id: "faq" },
         { name: "Contact", id: "contact" },
@@ -75,6 +77,30 @@ export default function LandingPage() {
     />
   </div>
 
+  <div id="pricing" data-section="pricing">
+      <PricingCardNine
+        animationType="blur-reveal"
+        textboxLayout="split"
+        useInvertedBackground={false}
+        title="Premium Packages"
+        description="Select the perfect creative package for your vision."
+        plans={[
+          {
+            id: "basic",            title: "Basic",            price: "$1,500",            period: "/session",            features: ["2 Hours Coverage", "50 Edited Photos", "Online Gallery", "Standard Delivery"],
+            button: { text: "Get Started" }
+          },
+          {
+            id: "premium",            title: "Premium",            price: "$3,500",            period: "/session",            features: ["6 Hours Coverage", "Cinematic Highlights Film", "200+ Edited Photos", "Priority Delivery"],
+            button: { text: "Most Popular" }
+          },
+          {
+            id: "luxury",            title: "Luxury",            price: "$6,000",            period: "/session",            features: ["Full Day Coverage", "Full Cinematic Film", "All Rights Included", "Aerial Shots", "Exclusive Print Box"],
+            button: { text: "Inquire Now" }
+          }
+        ]}
+      />
+  </div>
+
   <div id="services" data-section="services">
       <FeatureCardOne
       animationType="depth-3d"
@@ -82,7 +108,7 @@ export default function LandingPage() {
       gridVariant="uniform-all-items-equal"
       useInvertedBackground={false}
       features={[
-        { title: "Wedding PhoDtography", description: "Authentic and elegant capture of your most sacred moments.", imageSrc: "http://img.b2bpic.net/free-photo/bride-looks-somewhere-background-is-groom_1153-5978.jpg" },
+        { title: "Wedding Photography", description: "Authentic and elegant capture of your most sacred moments.", imageSrc: "http://img.b2bpic.net/free-photo/bride-looks-somewhere-background-is-groom_1153-5978.jpg" },
         { title: "Wedding Films", description: "Cinematic storytelling films that preserve your legacy.", imageSrc: "http://img.b2bpic.net/free-photo/young-japanese-men-portrait-urban-location_23-2149122888.jpg" },
         { title: "Commercial Ads", description: "High-impact visual strategy for modern brands.", imageSrc: "http://img.b2bpic.net/free-photo/busy-female-european-student-working-with-computer-drinking-coffee_197531-4956.jpg" },
         { title: "Brand Shoots", description: "Elevating your identity through luxury photography.", imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-posing-outdoors_23-2150204407.jpg" },
