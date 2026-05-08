@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
-import HeroSplit from '@/components/sections/hero/HeroSplit';
+import HeroOverlay from '@/components/sections/hero/HeroOverlay';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
@@ -45,8 +45,7 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroSplit
-      background={{ variant: "gradient-bars" }}
+      <HeroOverlay
       title="We Turn Moments Into Timeless Stories"
       description="Crafting premium cinematic visuals and photography for luxury brands and modern couples."
       buttons={[
@@ -55,15 +54,8 @@ export default function LandingPage() {
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778235320907-2izvyvs3.jpg"
       imageAlt="Cinematic production montage"
-      mediaAnimation="opacity"
-      avatarText="Trusted by 300+ creative partners"
-      marqueeItems={[
-        { type: "text", text: "Cinematic Production" },
-        { type: "text", text: "Luxury Branding" },
-        { type: "text", text: "Wedding Storytelling" },
-        { type: "text", text: "Aerial Cinematography" },
-        { type: "text", text: "Commercial Strategy" },
-      ]}
+      showBlur={true}
+      textPosition="bottom"
     />
   </div>
 
