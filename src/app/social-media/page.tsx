@@ -29,7 +29,6 @@ export default function SocialMediaPage() {
               { name: "Services", id: "/services" },
               { name: "Products", id: "/products" },
               { name: "FAQ", id: "/faq" },
-              { name: "Social Media", id: "/social-media" },
               { name: "Contact", id: "/contact" },
             ]}
             brandName="LARISSA PRO"
@@ -39,7 +38,12 @@ export default function SocialMediaPage() {
         <div className="min-h-screen py-20 px-8 flex items-center justify-center">
           <div className="max-w-2xl text-center">
             <h1 className="text-4xl font-bold mb-6">Our Social Media Presence</h1>
-            <p className="text-lg opacity-80">Explore our latest updates, behind-the-scenes content, and client features across our platforms.</p>
+            <p className="text-lg opacity-80">
+                Follow us on 
+                <a href="https://www.instagram.com/larissa._production/" className="mx-1 underline text-primary">Instagram</a> 
+                and 
+                <a href="https://www.facebook.com/Larissaproduction" className="mx-1 underline text-primary">Facebook</a>
+            </p>
           </div>
         </div>
 
@@ -47,7 +51,7 @@ export default function SocialMediaPage() {
           <FooterLogoEmphasis
             logoText="LARISSA PRO"
             columns={[
-              { items: [{ label: "Privacy Policy", href: "#" }] },
+              { items: [{ label: "Instagram", href: "https://www.instagram.com/larissa._production/" }, { label: "Facebook", href: "https://www.facebook.com/Larissaproduction" }] },
               { items: [{ label: "Terms of Service", href: "#" }] }
             ]}
           />
