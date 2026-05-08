@@ -12,9 +12,9 @@ import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
-import PricingCardThree from '@/components/sections/pricing/PricingCardThree';
+import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
-import { Award, Camera, Film, Star, Instagram, Youtube, Facebook, MessageCircle } from "lucide-react";
+import { Award, Camera, Film, Star } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -37,9 +37,9 @@ export default function LandingPage() {
         { name: "Home", id: "hero" },
         { name: "Portfolio", id: "portfolio" },
         { name: "Pricing", id: "pricing" },
-        { name: "Services", id: "/services" },
+        { name: "Services", id: "services" },
         { name: "FAQ", id: "faq" },
-        { name: "Social Media", id: "/social-media" },
+        { name: "Social Media", id: "social-media" },
         { name: "Contact", id: "contact" },
       ]}
       brandName="LARISSA PRO"
@@ -52,7 +52,7 @@ export default function LandingPage() {
       description="Crafting premium cinematic visuals and photography for luxury brands and modern couples."
       buttons={[
         { text: "Explore Our Cinematic Work", href: "#portfolio" },
-        { text: "Book Your Session", href: "/contact" },
+        { text: "Book Your Session", href: "#contact" },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778160081384-88zfh2iq.jpg"
       imageAlt="Cinematic production montage"
@@ -82,21 +82,16 @@ export default function LandingPage() {
   </div>
 
   <div id="pricing" data-section="pricing">
-      <PricingCardThree
+      <PricingCardNine
         animationType="blur-reveal"
         textboxLayout="split"
         useInvertedBackground={true}
-        title="Luxury Cinematic Wedding Packages"
-        description="Immersive, premium film and photography coverage to capture the true essence of your wedding."
+        title="Premium Cinematic Production"
+        description="Exquisite storytelling crafted for your most significant moments and professional visions."
         plans={[
-          {
-            id: "classic",            badge: "Classic",            price: "€2,900",            name: "Classic Wedding Coverage",            features: ["6 Hours Cinematic Videography", "Full Ceremony Edit", "Professional Audio Mastering", "Digital Gallery Delivery", "Soft Gold Accent Edit"],
-            buttons: [{ text: "Inquire Now", href: "/contact" }]
-          },
-          {
-            id: "luxury",            badge: "Luxury",            price: "€4,900",            name: "Luxury Cinematic Wedding",            features: ["Full Day Coverage", "Cinematic Feature Film", "Drone Aerial Shots", "Gold-Tier Cinematic Color Grade", "Personalized Luxury Print Album"],
-            buttons: [{ text: "Check Availability", href: "/contact" }]
-          }
+          { id: "p1", title: "Wedding Packages", price: "From €2,900", period: "Event", features: ["Basic Coverage", "Premium Cinematic Edit", "Luxury Highlights Film"], button: { text: "Inquire Wedding" } },
+          { id: "p2", title: "Commercial Video", price: "Custom Quote", period: "Project", features: ["Single Commercial Spot", "Brand Strategy Sessions", "Professional Color Grading"], button: { text: "Request Quote" } },
+          { id: "p3", title: "Social Media Monthly", price: "€1,500", period: "Monthly", features: ["Monthly Content Curation", "Short-Form Reels", "Brand Strategy Support"], button: { text: "Subscribe" } }
         ]}
       />
   </div>
@@ -180,7 +175,7 @@ export default function LandingPage() {
         title="Frequently Asked Questions"
         description="Common inquiries about our production process and services."
         faqs={[
-          { id: "q1", title: "How do I book a session?", content: "Simply fill out the inquiry form at our contact page with your project details and preferred dates. Alternatively, you can book your session here." },
+          { id: "q1", title: "How do I book a session?", content: "Simply fill out the inquiry form at our contact page with your project details and preferred dates." },
           { id: "q2", title: "What is the turnaround time?", content: "Typically, photography edits are ready within 14 days, and films within 30 days." },
           { id: "q3", title: "Do you travel for shoots?", content: "Absolutely. We specialize in destination weddings." },
           { id: "q4", title: "What is included in the package?", content: "Every package includes files, an online gallery, and editing." }
