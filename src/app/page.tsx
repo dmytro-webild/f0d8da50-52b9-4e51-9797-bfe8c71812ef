@@ -64,7 +64,7 @@ export default function LandingPage() {
   <div id="social-proof" data-section="social-proof">
     <SocialProofOne 
       title="Trusted by Modern Brands & Couples"
-      names={["VOGUE", "HARPER'S BAZAAR", "NETFLIX", "ADOBE", "SONY"]}
+      names={["Beeldkrakers", "ThsisVDO", "Sony", "Adobe", "Diamas clinic"]}
       useInvertedBackground={false}
       description="Collaborating with world-class industry leaders."
       textboxLayout="default"
