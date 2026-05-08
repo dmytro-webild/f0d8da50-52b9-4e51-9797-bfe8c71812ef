@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
+import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
 import HeroOverlay from '@/components/sections/hero/HeroOverlay';
@@ -182,17 +182,12 @@ export default function LandingPage() {
   </div>
 
   <div id="contact" data-section="contact">
-      <ContactSplitForm
-      useInvertedBackground={false}
-      title="Inquire About Your Project"
-      description="Let's bring your creative vision to life. Reach out for availability and custom quotes."
-      inputs={[
-        { name: "name", type: "text", placeholder: "Full Name", required: true },
-        { name: "email", type: "email", placeholder: "Email Address", required: true },
-        { name: "phone", type: "tel", placeholder: "WhatsApp Number" },
-      ]}
-      textarea={{ name: "message", placeholder: "Tell us about your event or project..." }}
-      imageSrc="http://img.b2bpic.net/free-photo/artist-props-photography-studio_23-2148885632.jpg"
+      <ContactCenter
+      tag="Contact"
+      title="Get in Touch"
+      description="We're here to help with any inquiries about our services."
+      buttonText="Submit Inquiry"
+      onSubmit={(email) => console.log("Submitted", email)}
     />
   </div>
 
