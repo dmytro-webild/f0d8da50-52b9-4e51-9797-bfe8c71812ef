@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactCenter from '@/components/sections/contact/ContactCenter';
+import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
 import FooterBase from '@/components/sections/footer/FooterBase';
 import HeroOverlay from '@/components/sections/hero/HeroOverlay';
@@ -14,7 +14,7 @@ import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
 import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
-import { Award, Camera, Film, Star } from "lucide-react";
+import { Award, Camera, Film, Star, MessageCircle } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -39,7 +39,6 @@ export default function LandingPage() {
         { name: "Pricing", id: "pricing" },
         { name: "Services", id: "services" },
         { name: "FAQ", id: "faq" },
-        { name: "Social Media", id: "social-media" },
         { name: "Contact", id: "contact" },
       ]}
       brandName="LARISSA PRO"
@@ -184,15 +183,39 @@ export default function LandingPage() {
       />
   </div>
 
+  <div id="contact" data-section="contact">
+    <ContactSplitForm
+        title="Let's Craft Your Story"
+        description="Reach out to us directly for personalized luxury production inquiries."
+        inputs={[
+            { name: "name", type: "text", placeholder: "Your Name" },
+            { name: "email", type: "email", placeholder: "Email Address" }
+        ]}
+        textarea={{ name: "message", placeholder: "Tell us about your vision..." }}
+        useInvertedBackground={true}
+    />
+  </div>
+
   <div id="footer" data-section="footer">
       <FooterBase
         logoText="LARISSA PRO"
         columns={[
-          { title: "Connect", items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }, { label: "YouTube", href: "#" }, { label: "Facebook", href: "#" }, { label: "WhatsApp", href: "#" }] },
+          { title: "Connect", items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }, { label: "YouTube", href: "#" }, { label: "Facebook", href: "#" }] },
           { title: "Contact", items: [{ label: "hello@larissapro.com", href: "mailto:hello@larissapro.com" }, { label: "+1 (555) 012-3456", href: "tel:+15550123456" }] }
         ]}
     />
   </div>
+
+  {/* Luxury Floating WhatsApp */}
+  <a
+    href="https://wa.me/15550123456?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20your%20cinematic%20services."
+    target="_blank"
+    rel="noopener noreferrer"
+    className="fixed bottom-8 right-8 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-500 text-white shadow-2xl transition-all duration-300 hover:scale-110 hover:shadow-emerald-500/30"
+    aria-label="Contact us on WhatsApp"
+  >
+    <MessageCircle className="h-8 w-8" />
+  </a>
       </ReactLenis>
     </ThemeProvider>
   );
