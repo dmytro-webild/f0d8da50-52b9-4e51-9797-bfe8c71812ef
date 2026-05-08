@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
-import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
+import FooterBase from '@/components/sections/footer/FooterBase';
 import HeroOverlay from '@/components/sections/hero/HeroOverlay';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
@@ -14,7 +14,7 @@ import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
 import PricingCardThree from '@/components/sections/pricing/PricingCardThree';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
-import { Award, Camera, Film, Star, Zap } from "lucide-react";
+import { Award, Camera, Film, Star, Instagram, Youtube, Facebook, MessageCircle } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -189,10 +189,12 @@ export default function LandingPage() {
   </div>
 
   <div id="footer" data-section="footer">
-      <FooterLogoReveal
-      logoText="LARISSA PRO"
-      leftLink={{ text: "Privacy Policy", href: "#" }}
-      rightLink={{ text: "Terms of Service", href: "#" }}
+      <FooterBase
+        logoText="LARISSA PRO"
+        columns={[
+          { title: "Connect", items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }, { label: "YouTube", href: "#" }, { label: "Facebook", href: "#" }, { label: "WhatsApp", href: "#" }] },
+          { title: "Contact", items: [{ label: "hello@larissapro.com", href: "mailto:hello@larissapro.com" }, { label: "+1 (555) 012-3456", href: "tel:+15550123456" }] }
+        ]}
     />
   </div>
       </ReactLenis>
