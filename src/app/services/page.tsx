@@ -5,7 +5,6 @@ import ReactLenis from "lenis/react";
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
-import { Award, Camera, Film, Star, Zap } from "lucide-react";
 
 export default function ServicesPage() {
   return (
@@ -29,6 +28,7 @@ export default function ServicesPage() {
               { name: "Portfolio", id: "/portfolio" },
               { name: "Pricing", id: "/pricing" },
               { name: "Services", id: "/services" },
+              { name: "Products", id: "/products" },
               { name: "FAQ", id: "/faq" },
               { name: "Social Media", id: "/social-media" },
               { name: "Contact", id: "/contact" },

@@ -38,6 +38,7 @@ export default function LandingPage() {
         { name: "Portfolio", id: "portfolio" },
         { name: "Pricing", id: "pricing" },
         { name: "Services", id: "services" },
+        { name: "Products", id: "/products" },
         { name: "FAQ", id: "faq" },
         { name: "Contact", id: "contact" },
       ]}
