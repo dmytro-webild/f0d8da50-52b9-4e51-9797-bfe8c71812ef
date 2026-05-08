@@ -79,12 +79,12 @@ export default function LandingPage() {
         plans={[
           {
             id: "wedding",            badge: "Wedding Collection",            price: "€2,500",            name: "Timeless Union",            features: ["8 Hours Coverage", "Cinematic Highlights Film", "Full Day Photography", "Drone Cinematic Shots", "Luxury Print Box"],
-            buttons: [{ text: "Inquire for Wedding" }]
+            buttons: [{ text: "Get Started" }]
           },
           {
             id: "commercial",            badge: "Commercial Production",            badgeIcon: Zap,
             price: "€4,500",            name: "Brand Elevation",            features: ["Full Day Production", "Strategic Brand Storytelling", "High-Quality 4K Edit", "Multi-platform Delivery", "Priority Workflow"],
-            buttons: [{ text: "Discuss Your Project" }]
+            buttons: [{ text: "Check Availability" }]
           }
         ]}
       />
