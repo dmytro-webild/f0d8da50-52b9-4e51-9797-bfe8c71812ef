@@ -54,7 +54,7 @@ export default function LandingPage() {
         { text: "Explore Our Cinematic Work", href: "#portfolio" },
         { text: "Book Your Session", href: "#contact" },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778160081384-88zfh2iq.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778160081384-88zfh2iq.jpg?_wi=2"
       imageAlt="Cinematic production montage"
       showBlur={true}
       textPosition="bottom"
