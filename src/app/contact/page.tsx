@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
-import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
+import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 
 export default function ContactPage() {
   return (
@@ -50,10 +50,12 @@ export default function ContactPage() {
         </div>
 
         <div id="footer" data-section="footer">
-          <FooterLogoReveal
+          <FooterLogoEmphasis
             logoText="LARISSA PRO"
-            leftLink={{ text: "Privacy Policy", href: "#" }}
-            rightLink={{ text: "Terms of Service", href: "#" }}
+            columns={[
+              { items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }] },
+              { items: [{ label: "Privacy", href: "#" }] }
+            ]}
           />
         </div>
       </ReactLenis>

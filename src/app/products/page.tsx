@@ -4,7 +4,7 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import ProductCatalog from '@/components/ecommerce/productCatalog/ProductCatalog';
-import FooterBase from '@/components/sections/footer/FooterBase';
+import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 
 export default function ProductsPage() {
   return (
@@ -47,11 +47,11 @@ export default function ProductsPage() {
         </div>
 
         <div id="footer" data-section="footer">
-          <FooterBase
+          <FooterLogoEmphasis
             logoText="LARISSA PRO"
             columns={[
-              { title: "Connect", items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }, { label: "YouTube", href: "#" }] },
-              { title: "Contact", items: [{ label: "hello@larissapro.com", href: "mailto:hello@larissapro.com" }] }
+              { items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }] },
+              { items: [{ label: "Contact", href: "mailto:hello@larissapro.com" }] }
             ]}
           />
         </div>

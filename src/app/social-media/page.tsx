@@ -3,7 +3,7 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
-import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
+import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 
 export default function SocialMediaPage() {
   return (
@@ -44,10 +44,12 @@ export default function SocialMediaPage() {
         </div>
 
         <div id="footer" data-section="footer">
-          <FooterLogoReveal
+          <FooterLogoEmphasis
             logoText="LARISSA PRO"
-            leftLink={{ text: "Privacy Policy", href: "#" }}
-            rightLink={{ text: "Terms of Service", href: "#" }}
+            columns={[
+              { items: [{ label: "Privacy Policy", href: "#" }] },
+              { items: [{ label: "Terms of Service", href: "#" }] }
+            ]}
           />
         </div>
       </ReactLenis>
