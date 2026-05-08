@@ -132,6 +132,23 @@ export default function LandingPage() {
     />
   </div>
 
+  <div id="testimonials" data-section="testimonials">
+      <TestimonialCardSix
+      animationType="blur-reveal"
+      textboxLayout="split-description"
+      useInvertedBackground={false}
+      testimonials={[
+        { id: "t1", name: "Sarah & Julian", handle: "Luxury Wedding", testimonial: "The cinematic film they produced is breathtaking. It's truly a piece of art that we will cherish forever.", imageSrc: "http://img.b2bpic.net/free-photo/portrait-adult-businesswoman-smiling_23-2148452640.jpg" },
+        { id: "t2", name: "Marcus Thorne", handle: "Brand Director", testimonial: "An incredible eye for detail. They redefined our commercial presence with top-tier production quality.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-middle-aged-attractive-woman-showing-thumb-up-outdoors_1262-12526.jpg" },
+        { id: "t3", name: "Elena Ross", handle: "Event Manager", testimonial: "Seamless execution and breathtaking results. They captured the event mood perfectly.", imageSrc: "http://img.b2bpic.net/free-photo/front-view-female-journalist-taking-interview_23-2149032408.jpg" },
+        { id: "t4", name: "James & Clara", handle: "Wedding Film", testimonial: "We couldn't have asked for a more professional and artistic team. Simply stunning cinematography.", imageSrc: "http://img.b2bpic.net/free-photo/hand-drawn-movie-script-close-up_23-2149066350.jpg" },
+        { id: "t5", name: "Tech Corp", handle: "Brand Shoot", testimonial: "The best decision for our rebranding campaign. Their storytelling approach is unmatched.", imageSrc: "http://img.b2bpic.net/free-photo/register-enquiry-online-web-page-concept_53876-124778.jpg" },
+      ]}
+      title="Client Experiences"
+      description="What our premium clients have to say about working with us."
+    />
+  </div>
+
   <div id="metrics" data-section="metrics">
       <MetricCardThree
       animationType="depth-3d"
@@ -162,23 +179,6 @@ export default function LandingPage() {
           { id: "q4", title: "What is included in the package?", content: "Every package includes high-resolution digital files, an online gallery, and professional editing." }
         ]}
       />
-  </div>
-
-  <div id="testimonials" data-section="testimonials">
-      <TestimonialCardSix
-      animationType="blur-reveal"
-      textboxLayout="split-description"
-      useInvertedBackground={false}
-      testimonials={[
-        { id: "t1", name: "Sarah & Julian", handle: "Luxury Wedding", testimonial: "The cinematic film they produced is breathtaking. It's truly a piece of art that we will cherish forever.", imageSrc: "http://img.b2bpic.net/free-photo/portrait-adult-businesswoman-smiling_23-2148452640.jpg" },
-        { id: "t2", name: "Marcus Thorne", handle: "Brand Director", testimonial: "An incredible eye for detail. They redefined our commercial presence with top-tier production quality.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-middle-aged-attractive-woman-showing-thumb-up-outdoors_1262-12526.jpg" },
-        { id: "t3", name: "Elena Ross", handle: "Event Manager", testimonial: "Seamless execution and breathtaking results. They captured the event mood perfectly.", imageSrc: "http://img.b2bpic.net/free-photo/front-view-female-journalist-taking-interview_23-2149032408.jpg" },
-        { id: "t4", name: "James & Clara", handle: "Wedding Film", testimonial: "We couldn't have asked for a more professional and artistic team. Simply stunning cinematography.", imageSrc: "http://img.b2bpic.net/free-photo/hand-drawn-movie-script-close-up_23-2149066350.jpg" },
-        { id: "t5", name: "Tech Corp", handle: "Brand Shoot", testimonial: "The best decision for our rebranding campaign. Their storytelling approach is unmatched.", imageSrc: "http://img.b2bpic.net/free-photo/register-enquiry-online-web-page-concept_53876-124778.jpg" },
-      ]}
-      title="Client Experiences"
-      description="What our premium clients have to say about working with us."
-    />
   </div>
 
   <div id="contact" data-section="contact">
