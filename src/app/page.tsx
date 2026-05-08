@@ -12,7 +12,7 @@ import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
-import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
+import PricingCardThree from '@/components/sections/pricing/PricingCardThree';
 import { Award, Camera, Film, Star, Zap } from "lucide-react";
 
 export default function LandingPage() {
@@ -70,25 +70,21 @@ export default function LandingPage() {
   </div>
 
   <div id="pricing" data-section="pricing">
-      <PricingCardFive
+      <PricingCardThree
         animationType="blur-reveal"
         textboxLayout="split"
         useInvertedBackground={true}
-        title="Premium Cinematic Packages"
-        description="Tailored solutions for high-end production."
+        title="Luxury Cinematic Packages"
+        description="Tailored solutions for professional video production in the Netherlands."
         plans={[
           {
-            id: "basic",            tag: "Essential",            price: "€1,500",            period: "/session",            description: "Core coverage for intimate moments.",            featuresTitle: "Included",            features: ["2 Hours Coverage", "50 Edited Photos", "Online Gallery", "Standard Delivery"],
-            button: { text: "Select Basic" }
+            id: "wedding",            badge: "Wedding Collection",            price: "€2,500",            name: "Timeless Union",            features: ["8 Hours Coverage", "Cinematic Highlights Film", "Full Day Photography", "Drone Cinematic Shots", "Luxury Print Box"],
+            buttons: [{ text: "Inquire for Wedding" }]
           },
           {
-            id: "premium",            tag: "Most Popular",            tagIcon: Zap,
-            price: "€3,500",            period: "/session",            description: "Elevated cinematic storytelling experience.",            featuresTitle: "Everything in Basic, plus:",            features: ["6 Hours Coverage", "Cinematic Highlights Film", "200+ Edited Photos", "Priority Delivery"],
-            button: { text: "Choose Premium" }
-          },
-          {
-            id: "luxury",            tag: "Exclusive",            price: "€6,000",            period: "/session",            description: "Total creative immersion and legacy creation.",            featuresTitle: "Everything in Premium, plus:",            features: ["Full Day Coverage", "Full Cinematic Film", "All Rights Included", "Aerial Shots", "Exclusive Print Box"],
-            button: { text: "Inquire Now" }
+            id: "commercial",            badge: "Commercial Production",            badgeIcon: Zap,
+            price: "€4,500",            name: "Brand Elevation",            features: ["Full Day Production", "Strategic Brand Storytelling", "High-Quality 4K Edit", "Multi-platform Delivery", "Priority Workflow"],
+            buttons: [{ text: "Discuss Your Project" }]
           }
         ]}
       />
