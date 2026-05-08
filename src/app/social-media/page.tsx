@@ -24,12 +24,12 @@ export default function SocialMediaPage() {
           <NavbarStyleCentered
             navItems={[
               { name: "Home", id: "/" },
-              { name: "Portfolio", id: "portfolio" },
-              { name: "Pricing", id: "pricing" },
-              { name: "Services", id: "services" },
-              { name: "FAQ", id: "faq" },
+              { name: "Portfolio", id: "/portfolio" },
+              { name: "Pricing", id: "/pricing" },
+              { name: "Services", id: "/services" },
+              { name: "FAQ", id: "/faq" },
               { name: "Social Media", id: "/social-media" },
-              { name: "Contact", id: "contact" },
+              { name: "Contact", id: "/contact" },
             ]}
             brandName="LARISSA PRO"
           />
