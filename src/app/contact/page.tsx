@@ -30,7 +30,6 @@ export default function ContactPage() {
               { name: "Services", id: "/services" },
               { name: "Products", id: "/products" },
               { name: "FAQ", id: "/faq" },
-              { name: "Social Media", id: "/social-media" },
               { name: "Contact", id: "/contact" },
             ]}
             brandName="LARISSA PRO"
@@ -53,7 +52,7 @@ export default function ContactPage() {
           <FooterLogoEmphasis
             logoText="LARISSA PRO"
             columns={[
-              { items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }] },
+              { items: [{ label: "Instagram", href: "https://www.instagram.com/larissa._production/" }, { label: "Facebook", href: "https://www.facebook.com/Larissaproduction" }] },
               { items: [{ label: "Privacy", href: "#" }] }
             ]}
           />
