@@ -12,7 +12,7 @@ import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
-import PricingCardNine from '@/components/sections/pricing/PricingCardNine';
+import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import { Award, Camera, Film, Star, MessageCircle } from "lucide-react";
 
@@ -81,17 +81,17 @@ export default function LandingPage() {
   </div>
 
   <div id="pricing" data-section="pricing">
-      <PricingCardNine
+      <PricingCardFive
         animationType="blur-reveal"
         textboxLayout="split"
         useInvertedBackground={true}
         title="Premium Cinematic Production"
-        description="Exquisite storytelling crafted for your most significant moments and professional visions."
+        description="Exquisite cinematic storytelling with a refined, luxury aesthetic featuring glassmorphism and gold accents."
         plans={[
-          { id: "p1", title: "Indoor Wedding Package", price: "€700", period: "Package", features: ["Cinematic Coverage", "Full Professional Edit", "Digital Gallery"], button: { text: "Book Now" } },
-          { id: "p2", title: "Full Cinematic Wedding Package", price: "€1,250", period: "Package", features: ["Cinematic Full Coverage", "Drone Footage", "Extended Highlights Reel"], button: { text: "Book Now" } },
-          { id: "p3", title: "Single Social Media Video", price: "€600", period: "Project", features: ["Short-Form Optimization", "Custom Color Grading", "Brand Integration"], button: { text: "Book Now" } },
-          { id: "p4", title: "Monthly Subscription Package", price: "€2,800", period: "Monthly", features: ["Consistent Content Creation", "Strategy Support", "Priority Scheduling"], button: { text: "Subscribe" } }
+          { id: "p1", tag: "Wedding", price: "€700", period: "Fixed Price", description: "Indoor Hall Wedding Package", featuresTitle: "Package Details", features: ["Cinematic Event Coverage", "Professional Color Grading", "Digital Gallery"], button: { text: "Select Package" } },
+          { id: "p2", tag: "Wedding", price: "€1,250", period: "Fixed Price", description: "Full Cinematic Wedding Package", featuresTitle: "Package Details", features: ["Full Cinematic Coverage", "Drone Cinematic Footage", "Extended Highlights Reel"], button: { text: "Select Package" } },
+          { id: "p3", tag: "Commercial", price: "€600", period: "Per Video", description: "Single Social Media Video", featuresTitle: "Package Details", features: ["Custom Short-form Edit", "Strategic Brand Messaging", "Priority Delivery"], button: { text: "Select Package" } },
+          { id: "p4", tag: "Commercial", price: "€2,800", period: "Monthly", description: "Monthly Subscription Package", featuresTitle: "Package Details", features: ["Consistent Content Creation", "Video Marketing Strategy", "Unlimited Revisions"], button: { text: "Select Package" } }
         ]}
       />
   </div>
