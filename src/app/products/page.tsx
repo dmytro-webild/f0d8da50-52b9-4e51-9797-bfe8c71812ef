@@ -50,8 +50,8 @@ export default function ProductsPage() {
           <FooterLogoEmphasis
             logoText="LARISSA PRO"
             columns={[
-              { items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }] },
-              { items: [{ label: "Contact", href: "mailto:hello@larissapro.com" }] }
+              { items: [{ label: "Instagram", href: "https://www.instagram.com/larissa._production/" }, { label: "Facebook", href: "https://www.facebook.com/Larissaproduction" }] },
+              { items: [{ label: "Contact", href: "tel:0618887508" }] }
             ]}
           />
         </div>

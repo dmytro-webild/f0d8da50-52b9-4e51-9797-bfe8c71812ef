@@ -30,7 +30,6 @@ export default function ServicesPage() {
               { name: "Services", id: "/services" },
               { name: "Products", id: "/products" },
               { name: "FAQ", id: "/faq" },
-              { name: "Social Media", id: "/social-media" },
               { name: "Contact", id: "/contact" },
             ]}
             brandName="LARISSA PRO"

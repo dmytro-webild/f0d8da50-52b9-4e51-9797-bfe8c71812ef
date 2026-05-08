@@ -201,15 +201,15 @@ export default function LandingPage() {
       <FooterLogoEmphasis
         logoText="LARISSA PRO"
         columns={[
-          { items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }, { label: "YouTube", href: "#" }] },
-          { items: [{ label: "Contact", href: "mailto:hello@larissapro.com" }, { label: "Privacy", href: "#" }] }
+          { items: [{ label: "Instagram", href: "https://www.instagram.com/larissa._production/" }, { label: "Facebook", href: "https://www.facebook.com/Larissaproduction" }, { label: "YouTube", href: "#" }] },
+          { items: [{ label: "Contact", href: "tel:0618887508" }, { label: "Privacy", href: "#" }] }
         ]}
     />
   </div>
 
   {/* Luxury Floating WhatsApp */}
   <a
-    href="https://wa.me/15550123456?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20your%20cinematic%20services."
+    href="https://wa.me/33618887508?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20your%20cinematic%20services."
     target="_blank"
     rel="noopener noreferrer"
     className="fixed bottom-8 right-8 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-500 text-white shadow-2xl transition-all duration-300 hover:scale-110 hover:shadow-emerald-500/30"
