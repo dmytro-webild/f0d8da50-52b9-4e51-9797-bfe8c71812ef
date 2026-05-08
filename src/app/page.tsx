@@ -39,6 +39,7 @@ export default function LandingPage() {
         { name: "Pricing", id: "pricing" },
         { name: "Services", id: "services" },
         { name: "FAQ", id: "faq" },
+        { name: "Social Media", id: "/social-media" },
         { name: "Contact", id: "contact" },
       ]}
       brandName="LARISSA PRO"
