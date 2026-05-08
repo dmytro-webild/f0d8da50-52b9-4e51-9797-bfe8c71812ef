@@ -85,16 +85,15 @@ export default function LandingPage() {
         animationType="blur-reveal"
         textboxLayout="split"
         useInvertedBackground={true}
-        title="Luxury Cinematic Packages"
-        description="Tailored solutions for professional video production in the Netherlands."
+        title="Luxury Cinematic Wedding Packages"
+        description="Immersive, premium film and photography coverage to capture the true essence of your wedding."
         plans={[
           {
-            id: "wedding",            badge: "Wedding Collection",            price: "€2,500",            name: "Timeless Union",            features: ["8 Hours Coverage", "Cinematic Highlights Film", "Full Day Photography", "Drone Cinematic Shots", "Luxury Print Box"],
-            buttons: [{ text: "Get Started" }]
+            id: "classic",            badge: "Classic",            price: "€2,900",            name: "Classic Wedding Coverage",            features: ["6 Hours Cinematic Videography", "Full Ceremony Edit", "Professional Audio Mastering", "Digital Gallery Delivery", "Soft Gold Accent Edit"],
+            buttons: [{ text: "Inquire Now" }]
           },
           {
-            id: "commercial",            badge: "Commercial Production",            badgeIcon: Zap,
-            price: "€4,500",            name: "Brand Elevation",            features: ["Full Day Production", "Strategic Brand Storytelling", "High-Quality 4K Edit", "Multi-platform Delivery", "Priority Workflow"],
+            id: "luxury",            badge: "Luxury",            price: "€4,900",            name: "Luxury Cinematic Wedding",            features: ["Full Day Coverage", "Cinematic Feature Film", "Drone Aerial Shots", "Gold-Tier Cinematic Color Grade", "Personalized Luxury Print Album"],
             buttons: [{ text: "Check Availability" }]
           }
         ]}
