@@ -12,7 +12,7 @@ import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
 import FaqDouble from '@/components/sections/faq/FaqDouble';
-import PricingCardFive from '@/components/sections/pricing/PricingCardFive';
+import PricingCardOne from '@/components/sections/pricing/PricingCardOne';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import { Award, Camera, Film, Star, MessageCircle } from "lucide-react";
 
@@ -82,17 +82,17 @@ export default function LandingPage() {
   </div>
 
   <div id="pricing" data-section="pricing">
-      <PricingCardFive
+      <PricingCardOne
         animationType="blur-reveal"
         textboxLayout="split"
         useInvertedBackground={true}
         title="Premium Cinematic Production"
         description="Exquisite cinematic storytelling with a refined, luxury aesthetic featuring glassmorphism and gold accents."
         plans={[
-          { id: "p1", tag: "Wedding", price: "€700", period: "Fixed Price", description: "Indoor Hall Wedding Package", featuresTitle: "Package Details", features: ["Cinematic Event Coverage", "Professional Color Grading", "Digital Gallery"], button: { text: "Select Package" } },
-          { id: "p2", tag: "Wedding", price: "€1,250", period: "Fixed Price", description: "Full Cinematic Wedding Package", featuresTitle: "Package Details", features: ["Full Cinematic Coverage", "Drone Cinematic Footage", "Extended Highlights Reel"], button: { text: "Select Package" } },
-          { id: "p3", tag: "Commercial", price: "€600", period: "Per Video", description: "Single Social Media Video", featuresTitle: "Package Details", features: ["Custom Short-form Edit", "Strategic Brand Messaging", "Priority Delivery"], button: { text: "Select Package" } },
-          { id: "p4", tag: "Commercial", price: "€2,800", period: "Monthly", description: "Monthly Subscription Package", featuresTitle: "Package Details", features: ["Consistent Content Creation", "Video Marketing Strategy", "Unlimited Revisions"], button: { text: "Select Package" } }
+          { id: "p1", badge: "Wedding", price: "€700", subtitle: "Indoor Hall Wedding Package", features: ["Cinematic Event Coverage", "Professional Color Grading", "Digital Gallery"] },
+          { id: "p2", badge: "Wedding", price: "€1,250", subtitle: "Full Cinematic Wedding Package", features: ["Full Cinematic Coverage", "Drone Cinematic Footage", "Extended Highlights Reel"] },
+          { id: "p3", badge: "Commercial", price: "€600", subtitle: "Single Social Media Video", features: ["Custom Short-form Edit", "Strategic Brand Messaging", "Priority Delivery"] },
+          { id: "p4", badge: "Commercial", price: "€2,800", subtitle: "Monthly Subscription Package", features: ["Consistent Content Creation", "Video Marketing Strategy", "Unlimited Revisions"] }
         ]}
       />
   </div>
