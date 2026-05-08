@@ -50,7 +50,7 @@ export default function LandingPage() {
       title="Elevate Your Legacy with Cinematic Storytelling"
       description="Crafting premium cinematic visuals and photography for luxury brands and modern couples."
       buttons={[
-        { text: "View Portfolio", href: "#portfolio" },
+        { text: "Explore Our Cinematic Work", href: "#portfolio" },
         { text: "Book Your Session", href: "#contact" },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DOi8K7KLodvNlpy7oYZwTRzymq/uploaded-1778160081384-88zfh2iq.jpg"
